@@ -21,6 +21,7 @@ I build backend systems for AI-driven products, using Python, Node.js and large 
 | **[Evaluating Open-Source LLMs in Sarcasm Detection](https://dspace.bracu.ac.bd/items/1db5a8e9-a189-4bb4-aed9-9efef7b4560b)** | Undergraduate thesis comparing five language models, supervised by Dr. Farig Yousuf Sadeque. Graded A- | Python, Ollama, Hugging Face |
 | **Eater's Digest** | Full-stack recipe sharing platform for the Software Engineering course. Graded A | Python, Django |
 | **Clustering with Neural Networks** | Clustering models trained on a CUDA-enabled GPU | Python, PyTorch, scikit-learn |
+| **[Cue in Goal](https://khandokerhamidunnabi.github.io/cue-in-goal/)** | 3D free-kick game for the browser, directed and play-tested by me | JavaScript, Three.js, Claude AI |
 
 ## Skills
 
