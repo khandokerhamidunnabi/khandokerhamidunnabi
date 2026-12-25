@@ -13,6 +13,13 @@ I build backend systems for AI-driven products, using Python, Node.js and large 
 - Designed and developed backend APIs, services and data pipelines that power AI-driven product features, and integrated large language models, AI/ML APIs and automation frameworks into intelligent backend systems.
 - Turned AI product requirements into maintainable backend code with the product and engineering team, through code reviews, sprints and stand-ups; fixed defects, optimised system performance and documented technical processes.
 
+**Executive Assistant, BRAC University Computer Club** (January 2022 to October 2025, volunteer)
+
+Member of the club from August 2021.
+
+- Mentored junior members for programming contests, covering BFS, DFS, Dijkstra, Prim and Kruskal.
+- Organised workshops on big data, machine learning, AI, computer vision and IoT, and coordinated seminars, ideathons and the En-Queue orientation for new members each semester.
+
 ## Projects and research
 
 | Work | What it is | Built with |
